@@ -21,15 +21,7 @@ else:
 ```
 
 ## Output
-```text
-4
-EVEN
-```
-
-```text
-7
-ODD
-```
+![Output](ex1_output.png)
 
 ## Result
 Successfully wrote a Python program to check whether the given number is **even** or **odd** using `if...else` statements.
