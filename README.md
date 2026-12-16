@@ -9,8 +9,8 @@ To write a Python program to check whether the given number is **even** or **odd
 1. Get an input from the user.
 2. Convert the input to an integer and store it in a variable `a`.
 3. Use the modulo operator `%` to check if `a % 2 == 0`.
-   - If true, print `"EVEN"`.
-   - Else, print `"ODD"`.
+  - If true, print `"EVEN"`.
+  - Else, print `"ODD"`.
 4. End the program.
 
 ## 🧾 Program
@@ -23,7 +23,8 @@ else:
 ```
 
 ## Output
-![Output](ex1_output.png)
+<img width="237" height="177" alt="image" src="https://github.com/user-attachments/assets/8b860266-ebdc-4b3f-84c2-b0b52b1333be" />
+<img width="276" height="173" alt="image" src="https://github.com/user-attachments/assets/4303552e-c3e9-4cc2-8b00-ef8fb1a0fad6" />
 
 ## Result
 Successfully wrote a Python program to check whether the given number is **even** or **odd** using `if...else` statements.
@@ -57,7 +58,7 @@ print("d:", d)
 ```
 
 ## Output
-![Output](ex2_output.png)
+<img width="337" height="230" alt="image" src="https://github.com/user-attachments/assets/f6d799a2-91be-421b-be64-a5d6b56a6619" />
 
 ## Result
 Successfully wrote a Python program that evaluates and prints the results of boolean and arithmetic expressions involving `True` and `False`.
@@ -82,7 +83,7 @@ print(y)
 ```
 
 ## Output
-![Output](ex3_output.png)
+<img width="93" height="147" alt="image" src="https://github.com/user-attachments/assets/32b2cd55-d615-4715-be2b-cc281b4bf945" />
 
 ## Result
 Successfully wrote a Python program that prints the characters `'T'` and `'a'` using character literals.
@@ -112,7 +113,7 @@ print(x.imag)
 ```
 
 ## Output
-![Output](ex4_output.png)
+<img width="462" height="306" alt="image" src="https://github.com/user-attachments/assets/3b99b238-0dd4-42d4-a9d2-5b1412586ebd" />
 
 ## Result
 Successfully wrote a Python program that reads two integers, creates a complex number using them, and then prints the complex number along with its real and imaginary parts.
@@ -135,7 +136,7 @@ print(men_stepped_on_the_moon)
 ```
 
 ## Output
-![Output](ex5_output.png)
+<img width="347" height="207" alt="image" src="https://github.com/user-attachments/assets/9dbd292a-5736-4618-b270-d9bcaf652fbe" />
 
 ## Result
 Successfully wrote a Python program that reads a string from the user and then print it.
