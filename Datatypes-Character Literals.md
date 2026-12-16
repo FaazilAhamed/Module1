@@ -17,10 +17,7 @@ print(y)
 ```
 
 ## Output
-```text
-T
-a
-```
+![Output](ex3_output.png)
 
 ## Result
 Successfully wrote a Python program that prints the characters `'T'` and `'a'` using character literals.
