@@ -26,12 +26,7 @@ print("d:", d)
 ```
 
 ## Output
-```text
-a is False
-b is True
-c: 2
-d: 9
-```
+![Output](ex2_output.png)
 
 ## Result
 Successfully wrote a Python program that evaluates and prints the results of boolean and arithmetic expressions involving `True` and `False`.
