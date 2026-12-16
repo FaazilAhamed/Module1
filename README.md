@@ -83,7 +83,7 @@ print(y)
 ```
 
 ## Output
-<img width="93" height="147" alt="image" src="https://github.com/user-attachments/assets/32b2cd55-d615-4715-be2b-cc281b4bf945" />
+<img width="93" height="147" alt="image" src="https://github.com/user-attachments/assets/32b27cd5-d615-4715-be2b-cc281b4bf945" />
 
 ## Result
 Successfully wrote a Python program that prints the characters `'T'` and `'a'` using character literals.
