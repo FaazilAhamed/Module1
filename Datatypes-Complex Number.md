@@ -22,7 +22,7 @@ print(x.imag)
 ```
 
 ## Output
-![Output](ex4_output.png)
+<img width="462" height="306" alt="image" src="https://github.com/user-attachments/assets/3b99b238-0dd4-42d4-a9d2-5b1412586ebd" />
 
 ## Result
 Successfully wrote a Python program that reads two integers, creates a complex number using them, and then prints the complex number along with its real and imaginary parts.
