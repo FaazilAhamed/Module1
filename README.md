@@ -23,15 +23,7 @@ else:
 ```
 
 ## Output
-```text
-4
-EVEN
-```
-
-```text
-7
-ODD
-```
+![Output](ex1_output.png)
 
 ## Result
 Successfully wrote a Python program to check whether the given number is **even** or **odd** using `if...else` statements.
@@ -65,12 +57,7 @@ print("d:", d)
 ```
 
 ## Output
-```text
-a is False
-b is True
-c: 2
-d: 9
-```
+![Output](ex2_output.png)
 
 ## Result
 Successfully wrote a Python program that evaluates and prints the results of boolean and arithmetic expressions involving `True` and `False`.
@@ -95,10 +82,7 @@ print(y)
 ```
 
 ## Output
-```text
-T
-a
-```
+![Output](ex3_output.png)
 
 ## Result
 Successfully wrote a Python program that prints the characters `'T'` and `'a'` using character literals.
@@ -128,13 +112,7 @@ print(x.imag)
 ```
 
 ## Output
-```text
-3
-4
-(3+4j)
-3.0
-4.0
-```
+![Output](ex4_output.png)
 
 ## Result
 Successfully wrote a Python program that reads two integers, creates a complex number using them, and then prints the complex number along with its real and imaginary parts.
@@ -157,10 +135,7 @@ print(men_stepped_on_the_moon)
 ```
 
 ## Output
-```text
-Neil Armstrong
-Neil Armstrong
-```
+![Output](ex5_output.png)
 
 ## Result
 Successfully wrote a Python program that reads a string from the user and then print it.
