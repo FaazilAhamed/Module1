@@ -15,7 +15,7 @@ print(men_stepped_on_the_moon)
 ```
 
 ## Output
-![Output](ex5_output.png)
+<img width="347" height="207" alt="image" src="https://github.com/user-attachments/assets/9dbd292a-5736-4618-b270-d9bcaf652fbe" />
 
 ## Result
 Successfully wrote a Python program to read a string from the user and then print it.
