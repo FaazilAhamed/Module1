@@ -15,10 +15,7 @@ print(men_stepped_on_the_moon)
 ```
 
 ## Output
-```text
-Neil Armstrong
-Neil Armstrong
-```
+![Output](ex5_output.png)
 
 ## Result
 Successfully wrote a Python program to read a string from the user and then print it.
